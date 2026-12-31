@@ -1,0 +1,326 @@
+.app {
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.header {
+  background: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 800;
+  color: #4f46e5;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  background: #4f46e5;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+}
+
+.header-text {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 850px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+.welcome {
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #6366f1;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.welcome h1 {
+  font-size: 36px;
+  margin: 10px 0;
+  color: #1e293b;
+}
+
+.subtitle {
+  color: #64748b;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.stat-card span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.stat-card h2 {
+  font-size: 28px;
+  margin-top: 10px;
+  color: #4f46e5;
+}
+
+.form-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 30px;
+}
+
+.form-card h2 {
+  font-size: 19px;
+  margin-bottom: 20px;
+  color: #1e293b;
+}
+
+.form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dbe1ea;
+  border-radius: 8px;
+  font: inherit;
+  outline: none;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #6366f1;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.add-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 13px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #4338ca;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.todo-section {
+  margin-top: 35px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  color: #1e293b;
+}
+
+.section-heading span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.todo-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.check-btn {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  border: 2px solid #cbd5e1;
+  background: white;
+  border-radius: 50%;
+  cursor: pointer;
+  color: white;
+}
+
+.check-btn.checked {
+  background: #16a34a;
+  border-color: #16a34a;
+}
+
+.todo-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.todo-content h3 {
+  font-size: 16px;
+  color: #1e293b;
+  overflow-wrap: anywhere;
+}
+
+.todo-content p {
+  color: #64748b;
+  margin-top: 6px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.todo-content small {
+  display: block;
+  color: #94a3b8;
+  margin-top: 9px;
+  font-size: 12px;
+}
+
+.completed .todo-content h3 {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.delete-btn {
+  background: #fff1f2;
+  color: #e11d48;
+  border: none;
+  padding: 9px 13px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #ffe4e6;
+}
+
+.empty {
+  text-align: center;
+  background: white;
+  border: 1px solid #e5e7eb;
+  padding: 45px 20px;
+  border-radius: 12px;
+}
+
+.empty-icon {
+  font-size: 35px;
+  color: #6366f1;
+  margin-bottom: 12px;
+}
+
+.empty h3 {
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.empty p,
+.message {
+  color: #64748b;
+}
+
+.error {
+  background: #fff1f2;
+  color: #be123c;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 15px 20px;
+  }
+
+  .header-text {
+    display: none;
+  }
+
+  .container {
+    margin: 30px auto;
+  }
+
+  .welcome h1 {
+    font-size: 29px;
+  }
+
+  .stats {
+    gap: 8px;
+  }
+
+  .stat-card {
+    padding: 13px 10px;
+  }
+
+  .stat-card span {
+    font-size: 12px;
+  }
+
+  .stat-card h2 {
+    font-size: 23px;
+  }
+
+  .todo-card {
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .delete-btn {
+    padding: 8px;
+    font-size: 12px;
+  }
+}
