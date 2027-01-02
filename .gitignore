@@ -15,4 +15,5 @@ dist/
 # VS Code
 .vscode/
 
+# Docker Compose
 docker-compose.yml
